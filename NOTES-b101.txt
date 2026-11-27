@@ -1,0 +1,4 @@
+Internal verification notes b101
+Date: 2026-11-27
+Build check: OK
+Feedback welcome through repository issues.
